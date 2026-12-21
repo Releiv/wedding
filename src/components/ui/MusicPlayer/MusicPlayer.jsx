@@ -53,7 +53,7 @@ export function MusicPlayer() {
     <>
       <audio 
         ref={audioRef} 
-        src="/music/wedding.mp3" 
+        src={`${import.meta.env.BASE_URL}music/wedding.mp3`} 
         loop 
         volume={volume}
         preload="auto"

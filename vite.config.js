@@ -12,5 +12,5 @@ export default defineConfig({
       hook: 'writeBundle'
     })
   ],
-  base: '/',
+  base: '/wedding/',
 })
